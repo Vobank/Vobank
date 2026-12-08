@@ -3,7 +3,7 @@
 I build tooling for AI coding agents: Claude Code plugins and MCP servers that let an agent work for hours, check its own output and safely reach the real machine. Based in Mannheim, Germany.
 
 **Now** — shipping **GesetzPortal**, then starting an **emulator from scratch**  
-**Write** — Python · TypeScript · C# · Shell · PowerShell · Kotlin  
+**Code** — Python (main) · PowerShell · Kotlin · HTML/CSS/JS  
 **Speak** — Deutsch · English · Українська · Русский  
 **Site** — [vobank.github.io/vobank-site](https://vobank.github.io/vobank-site)
 
