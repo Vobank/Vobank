@@ -1,6 +1,6 @@
 ## Hi, I'm Volodymyr 👋
 
-I build tooling for AI coding agents: Claude Code plugins and MCP servers that let an agent work for hours, check its own output and safely reach the real machine. Based in Mannheim, Germany.
+Python developer from Mannheim. Most of my time goes into one question: how do you get an AI coding agent to work for hours without babysitting it? My answer so far is a set of Claude Code plugins, and Autopilot is the main one.
 
 **Now** — shipping **GesetzPortal**, then starting an **emulator from scratch**  
 **Code** — Python (advanced) · Kotlin, PowerShell, HTML/CSS/JavaScript (basics)  
@@ -13,29 +13,27 @@ I build tooling for AI coding agents: Claude Code plugins and MCP servers that l
 
 | Project | What it does |
 |---|---|
-| **[claude-code-autopilot](https://github.com/Vobank/claude-code-autopilot)** | Autonomous mode for Claude Code: plans the architecture first, builds in verified slices, runs quality gates and an independent reviewer, and keeps going until you say stop. 400+ commits, docs in 13 languages. |
-| **[autopilot-arena](https://github.com/Vobank/autopilot-arena)** | Open benchmark for Autopilot: every run, score, blind-judge verdict, transcript and produced code. |
-| **[fresh-web](https://github.com/Vobank/fresh-web)** | Keyless, current web access for Claude Code: search, clean reading, cited research. MCP server. |
-| **[claude-arms](https://github.com/Vobank/claude-arms)** | Hands and eyes for Claude Code on Windows, isolated in Windows Sandbox or a VM. MCP server. |
-| **[vobank-wake](https://github.com/Vobank/vobank-wake)** | Turn your PC on from anywhere for Claude Code: Wake-on-LAN relay, sleep and check-in mode, Tailscale-only remote desktop. |
-| **[claude-hands](https://github.com/Vobank/claude-hands)** | Browser extension: hand a task from any web chat to Claude Code and get the report back, in one click. |
+| **[claude-code-autopilot](https://github.com/Vobank/claude-code-autopilot)** | The one I spend most of my time on. Claude plans the architecture first, builds in small verified steps, runs your tests and an independent reviewer, and keeps going until you stop it, instead of saying "Done!" after twenty minutes. |
+| **[autopilot-arena](https://github.com/Vobank/autopilot-arena)** | Every benchmark run of Autopilot, published raw: failed runs, token costs and all. Where it doesn't help, you'll see that too. |
+| **[fresh-web](https://github.com/Vobank/fresh-web)** | Lets Claude Code search and read the current web without API keys, and cite what it found. |
+| **[claude-arms](https://github.com/Vobank/claude-arms)** | Hands and eyes for Claude Code on Windows, inside Windows Sandbox or a VM instead of your real desktop. |
+| **[vobank-wake](https://github.com/Vobank/vobank-wake)** | Wakes your PC from anywhere so Claude Code can keep working: Wake-on-LAN relay, sleep and check-in mode, remote desktop over Tailscale only. |
+| **[claude-hands](https://github.com/Vobank/claude-hands)** | Browser extension: one click moves a task from any web chat to Claude Code, and the report comes back. |
 
 ### Other things I've built
 
-- **[postdate](https://github.com/Vobank/postdate)** — write now, deliver later: scheduled email, Telegram, Discord, Slack and webhooks, on your own computer or on Cloudflare. *TypeScript*
-- **[TextFixer](https://github.com/Vobank/TextFixer)** — hotkey text correction and iPhone-style T9 autocorrect for any Windows app, 49 languages.
-- **[Ulvar](https://github.com/Vobank/Ulvar)** — local AI assistant for Windows: chat, code, 300+ PC-control skills; conversations are encrypted and never leave the machine.
-- **[photo](https://github.com/Vobank/photo)** — local AI image generation and editing studio for NVIDIA RTX GPUs.
-- **[SafeVault](https://github.com/Vobank/SafeVault)** — file and note encryption: AES-256-GCM, scrypt key derivation, fully offline.
-- **[discord-server-bot](https://github.com/Vobank/discord-server-bot)** — Discord bot for a game community: onboarding, departments, music, levels, protection, set up without code.
+- **[postdate](https://github.com/Vobank/postdate)** — write a message now, send it later: email, Telegram, Discord, Slack or a webhook, from your own computer or from Cloudflare.
+- **[TextFixer](https://github.com/Vobank/TextFixer)** — fixes what you're typing with one hotkey, plus iPhone-style autocorrect in any Windows app. 49 languages.
+- **[Ulvar](https://github.com/Vobank/Ulvar)** — a local AI assistant for Windows, like a desktop Claude app that never leaves your machine. 300+ PC-control skills, encrypted chats.
+- **[photo](https://github.com/Vobank/photo)** — a local image generation and editing studio for NVIDIA RTX cards.
+- **[SafeVault](https://github.com/Vobank/SafeVault)** — encrypts files and notes with a master password (AES-256-GCM, scrypt). Fully offline.
+- **[discord-server-bot](https://github.com/Vobank/discord-server-bot)** — the bot behind a gaming community's Discord: onboarding, departments, music, levels, protection. Set up without writing code.
 
 ### Coming soon
 
-- **GesetzPortal** — German federal law in one place: read, search, get answers. *C#*
-- **Emulator** — written from scratch, documented as I go.
+- **GesetzPortal** — German federal law in one place: read it, search it, ask questions about it.
+- **An emulator, from scratch.** I'll document the whole thing as I go.
 
 ### How I work
 
-- Architecture first, then small verified steps.
-- Tests and an independent review before anything is called done.
-- AI-assisted, human-reviewed.
+I plan the architecture before I write code, and I ship in small steps that are tested before they count as done. I use AI a lot, and I review what it writes. Questions and issues are welcome in any of my repos.
