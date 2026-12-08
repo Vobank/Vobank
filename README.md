@@ -20,6 +20,10 @@ Python developer from Mannheim. Most of my time goes into one question: how do y
 | **[vobank-wake](https://github.com/Vobank/vobank-wake)** | Wakes your PC from anywhere so Claude Code can keep working: Wake-on-LAN relay, sleep and check-in mode, remote desktop over Tailscale only. |
 | **[claude-hands](https://github.com/Vobank/claude-hands)** | Browser extension: one click moves a task from any web chat to Claude Code, and the report comes back. |
 
+**Autopilot in 67 seconds:**
+
+https://github.com/user-attachments/assets/1572c118-cd64-4423-b9dd-48fb04c12352
+
 ### Other things I've built
 
 - **[postdate](https://github.com/Vobank/postdate)** — write a message now, send it later: email, Telegram, Discord, Slack or a webhook, from your own computer or from Cloudflare.
