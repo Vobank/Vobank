@@ -7,7 +7,8 @@ Python developer from Mannheim. Most of my time goes into one question: how do y
 **Tools** — Git & GitHub · AI tools and local models · Windows and macOS setup  
 **Speak** — Deutsch · English · Українська · Русский  
 **Site** — [vobank.github.io/vobank-site](https://vobank.github.io/vobank-site)  
-**Bluesky** — [@vobank.bsky.social](https://bsky.app/profile/vobank.bsky.social)
+**Bluesky** — [@vobank.bsky.social](https://bsky.app/profile/vobank.bsky.social)  
+**YouTube** — [@vobankdev](https://www.youtube.com/@vobankdev)
 
 ### Claude Code plugins
 
