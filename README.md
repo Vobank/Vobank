@@ -4,7 +4,7 @@ Python developer from Mannheim. Most of my time goes into one question: how do y
 
 **Now** — shipping **GesetzPortal**, then starting an **emulator from scratch**  
 **Code** — Python (advanced) · Kotlin, PowerShell, HTML/CSS/JavaScript (basics)  
-**Tools** — Git & GitHub · AI tools and local models · Windows and macOS setup  
+**Tools** — Git & GitHub · AI tools and local models · Linux, Windows and macOS setup  
 **Speak** — Deutsch · English · Українська · Русский  
 **Site** — [vobank.github.io/vobank-site](https://vobank.github.io/vobank-site)  
 **Bluesky** — [@vobank.bsky.social](https://bsky.app/profile/vobank.bsky.social)  
