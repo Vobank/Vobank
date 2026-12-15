@@ -15,6 +15,7 @@ Python developer based near Frankfurt (Mannheim). Most of my time goes into one 
 | Project | What it does |
 |---|---|
 | **[claude-code-autopilot](https://github.com/Vobank/claude-code-autopilot)** | The one I spend most of my time on. Claude plans the architecture first, builds in small verified steps, runs your tests and an independent reviewer, and keeps going until you stop it, instead of saying "Done!" after twenty minutes. |
+| **[claude-code-hooks](https://github.com/Vobank/claude-code-hooks)** | Tiny, tested hooks you can copy in 30 seconds: one bash file each. `guard.sh` refuses `rm -rf ~`, force pushes and `curl … \| sh`; `keep-going.sh` keeps Claude working until your TODO list is done. |
 | **[autopilot-arena](https://github.com/Vobank/autopilot-arena)** | Every benchmark run of Autopilot, published raw: failed runs, token costs and all. Where it doesn't help, you'll see that too. |
 | **[fresh-web](https://github.com/Vobank/fresh-web)** | Lets Claude Code search and read the current web without API keys, and cite what it found. |
 | **[claude-arms](https://github.com/Vobank/claude-arms)** | Hands and eyes for Claude Code on Windows, inside Windows Sandbox or a VM instead of your real desktop. |
