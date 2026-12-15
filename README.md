@@ -1,6 +1,6 @@
 ## Hi, I'm Volodymyr 👋
 
-Python developer from Mannheim. Most of my time goes into one question: how do you get an AI coding agent to work for hours without babysitting it? My answer so far is a set of Claude Code plugins, and Autopilot is the main one.
+Python developer based near Frankfurt (Mannheim). Most of my time goes into one question: how do you get an AI coding agent to work for hours without babysitting it? My answer so far is a set of Claude Code plugins, and Autopilot is the main one.
 
 **Now** — shipping **GesetzPortal**, then starting an **emulator from scratch**  
 **Code** — Python (advanced) · Kotlin, PowerShell, HTML/CSS/JavaScript (basics)  
