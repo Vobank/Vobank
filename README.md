@@ -1,6 +1,6 @@
 ## Hi, I'm Volodymyr 👋
 
-Python developer based near Frankfurt (Mannheim). Most of my time goes into one question: how do you get an AI coding agent to work for hours without babysitting it? My answer so far is a set of Claude Code plugins, and Autopilot is the main one.
+9th-grade student in Mannheim. Most of my time goes into one question: how do you get an AI coding agent to work for hours without babysitting it? My answer so far is a set of Claude Code plugins, and Autopilot is the main one.
 
 **Now** — shipping **GesetzPortal**, then starting an **emulator from scratch**  
 **Code** — Python (advanced) · Kotlin, PowerShell, HTML/CSS/JavaScript (basics)  
@@ -33,7 +33,6 @@ https://github.com/user-attachments/assets/1572c118-cd64-4423-b9dd-48fb04c12352
 - **[Ulvar](https://github.com/Vobank/Ulvar)** — a local AI assistant for Windows, like a desktop Claude app that never leaves your machine. 300+ PC-control skills, encrypted chats.
 - **[photo](https://github.com/Vobank/photo)** — a local image generation and editing studio for NVIDIA RTX cards.
 - **[SafeVault](https://github.com/Vobank/SafeVault)** — encrypts files and notes with a master password (AES-256-GCM, scrypt). Fully offline.
-- **[discord-server-bot](https://github.com/Vobank/discord-server-bot)** — the bot behind a gaming community's Discord: onboarding, departments, music, levels, protection. Set up without writing code.
 
 ### Coming soon
 
