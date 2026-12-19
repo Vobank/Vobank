@@ -30,9 +30,9 @@ https://github.com/user-attachments/assets/1572c118-cd64-4423-b9dd-48fb04c12352
 
 - **[postdate](https://github.com/Vobank/postdate)** — write a message now, send it later: email, Telegram, Discord, Slack or a webhook, from your own computer or from Cloudflare.
 - **[TextFixer](https://github.com/Vobank/TextFixer)** — fixes what you're typing with one hotkey, plus iPhone-style autocorrect in any Windows app. 49 languages.
-- **[Ulvar](https://github.com/Vobank/Ulvar)** — a local AI assistant for Windows, like a desktop Claude app that never leaves your machine. 300+ PC-control skills, encrypted chats.
+- **[Ulvar](https://github.com/Vobank/Ulvar)** — a local AI assistant for Windows, like a desktop Claude app that never leaves your machine. 300+ PC-control skills, encrypted chats (a learning project, not audited).
 - **[photo](https://github.com/Vobank/photo)** — a local image generation and editing studio for NVIDIA RTX cards.
-- **[SafeVault](https://github.com/Vobank/SafeVault)** — encrypts files and notes with a master password (AES-256-GCM, scrypt). Fully offline.
+- **[SafeVault](https://github.com/Vobank/SafeVault)** — encrypts files and notes with a master password (AES-256-GCM, scrypt). Fully offline. A learning project, not audited.
 
 ### Coming soon
 
@@ -41,4 +41,4 @@ https://github.com/user-attachments/assets/1572c118-cd64-4423-b9dd-48fb04c12352
 
 ### How I work
 
-I plan the architecture before I write code, and I ship in small steps that are tested before they count as done. I use AI a lot, and I review what it writes. Questions and issues are welcome in any of my repos.
+Most of my code is written by Claude Code. My part is the rest: I decide what to build and what it has to do, try it on my own PC, read the reviews and send the work back when it is wrong. The whole split for Autopilot is in [How this was built](https://github.com/Vobank/claude-code-autopilot/blob/main/docs/how-it-was-built.md). Questions and issues are welcome in any of my repos.
